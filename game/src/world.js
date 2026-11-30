@@ -76,11 +76,14 @@ export function addStar(world, x, y) {
 export function presetTower(world) {
   clearWorld(world);
   const cx = world.width / 2, floor = world.bounds.floor;
+  // Brickwork: alternate rows offset by half a box so each box bridges
+  // the joint below it — the tower stands until something hits it.
   for (let row = 0; row < 7; row++) {
     const y = floor - 32 - row * 64;
+    const offset = row % 2 === 0 ? 0 : 34;
     const n = row % 2 === 0 ? 3 : 2;
     for (let i = 0; i < n; i++) {
-      const x = cx + (i - (n - 1) / 2) * 68 + (row % 2 ? 8 : -8);
+      const x = cx + (i - (n - 1) / 2) * 68 + offset - (row % 2 ? 34 : 0);
       addBox(world, x, y, 64, 64);
     }
   }
