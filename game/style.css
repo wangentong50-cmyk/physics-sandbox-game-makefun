@@ -1,0 +1,59 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: #0b1220;
+  color: #e2e8f0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  min-height: 100vh;
+}
+header { padding: 14px 20px 6px; display: flex; align-items: baseline; gap: 14px; }
+header h1 { font-size: 26px; letter-spacing: 0.5px; }
+.tagline { color: #94a3b8; font-size: 14px; }
+#toolbar {
+  display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
+  padding: 8px 20px; background: #111c33; border-top: 1px solid #1e293b; border-bottom: 1px solid #1e293b;
+}
+#toolbar button {
+  background: #1e293b; color: #e2e8f0; border: 1px solid #334155;
+  border-radius: 8px; padding: 7px 10px; cursor: pointer; font-size: 13px;
+}
+#toolbar button:hover { background: #2b3b57; }
+#toolbar button.active { background: #0369a1; border-color: #38bdf8; }
+#toolbar .tool .icon { margin-right: 5px; }
+#toolbar .sep { width: 1px; height: 26px; background: #334155; margin: 0 4px; }
+#toolbar .gravity { font-size: 13px; color: #94a3b8; display: flex; align-items: center; gap: 6px; margin-left: 8px; }
+#toolbar .gravity input { width: 110px; accent-color: #38bdf8; }
+main { display: flex; gap: 14px; padding: 14px 20px; align-items: flex-start; }
+#stage { position: relative; flex: 0 0 auto; }
+#game {
+  display: block; width: 1280px; max-width: calc(100vw - 340px); height: auto;
+  border-radius: 10px; border: 1px solid #1e293b; background: #0f172a; cursor: crosshair;
+}
+#toast {
+  position: absolute; left: 50%; top: 18px; transform: translateX(-50%) translateY(-8px);
+  background: rgba(2, 132, 199, 0.92); color: #fff; padding: 8px 16px; border-radius: 999px;
+  font-size: 14px; opacity: 0; pointer-events: none; transition: opacity 0.18s, transform 0.18s;
+}
+#toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+aside { width: 260px; flex: 0 0 260px; display: flex; flex-direction: column; gap: 12px; }
+#goals, #stats, #howto {
+  background: #111c33; border: 1px solid #1e293b; border-radius: 10px; padding: 12px 14px;
+}
+#goals h2, #howto h2 { font-size: 15px; margin-bottom: 8px; }
+.goal { display: flex; gap: 10px; padding: 7px 0; border-top: 1px solid #1e293b; }
+.goal:first-of-type { border-top: none; }
+.goal .check { font-size: 18px; color: #64748b; }
+.goal.done .check { color: #4ade80; }
+.goal b { display: block; font-size: 13px; }
+.goal small { color: #94a3b8; font-size: 12px; line-height: 1.35; display: block; margin-top: 2px; }
+#stats { display: flex; justify-content: space-between; }
+#stats div { text-align: center; }
+#stats span { display: block; font-size: 11px; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.5px; }
+#stats b { font-size: 20px; }
+#howto ul { padding-left: 18px; font-size: 13px; line-height: 1.55; color: #cbd5e1; }
+#howto li { margin-bottom: 5px; }
+#howto p { font-size: 13px; color: #94a3b8; margin-top: 10px; line-height: 1.5; }
+footer {
+  display: flex; justify-content: space-between; gap: 20px;
+  padding: 10px 20px 16px; color: #64748b; font-size: 12px;
+}
+#hint { color: #38bdf8; }
