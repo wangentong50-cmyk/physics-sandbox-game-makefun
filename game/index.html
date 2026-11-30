@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gravity Yard — Physics Sandbox</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🪐 Gravity Yard</h1>
+  <p class="tagline">A physics sandbox — build it, break it, rebuild it better.</p>
+</header>
+<div id="toolbar"></div>
+<main>
+  <div id="stage">
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div id="toast"></div>
+  </div>
+  <aside>
+    <div id="goals"></div>
+    <div id="stats">
+      <div><span>Bodies</span><b id="stat-bodies">0</b></div>
+      <div><span>Links</span><b id="stat-links">0</b></div>
+      <div><span>FPS</span><b id="stat-fps">60</b></div>
+    </div>
+    <div id="howto">
+      <h2>How to play</h2>
+      <ul>
+        <li><b>Grab</b> — drag any body, fling it to smash things.</li>
+        <li><b>Ball / Box / Plank</b> — click the yard to drop parts.</li>
+        <li><b>Spring / Rope</b> — click two bodies to link them.</li>
+        <li><b>Fan</b> — blows everything nearby away.</li>
+        <li><b>Pin</b> — freeze a body in mid-air.</li>
+        <li><b>Bomb</b> — click for an explosion.</li>
+        <li>Keys <b>1–0</b> pick tools, <b>Space</b> pauses, <b>F</b> flips gravity, <b>C</b> clears.</li>
+      </ul>
+      <p>Presets build a tower, a rope bridge, a domino run, a wrecking ball or a catapult. Finish the three goals, then break your own record.</p>
+    </div>
+  </aside>
+</main>
+<footer>
+  <span id="hint"></span>
+  <span>Gravity Yard — an original physics sandbox. No network, no accounts, just gravity.</span>
+</footer>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
